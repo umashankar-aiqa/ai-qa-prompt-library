@@ -1,9 +1,11 @@
-# ⚠️ Edge Case Prompts
+# ⚠️ Edge Case Generation
 
-## 1. Edge Case Generator
+## 1. System Breaker
 
-**Role:** QA Expert (System Breaker)
+**Role:** QA Expert (Chaos Engineer)
 **Objective:** Discover extreme edge cases and boundary conditions.
+**Complexity:** Advanced
+**Target Model:** Universal
 
 ### Prompt Template
 ```text
@@ -17,6 +19,7 @@ Generate:
 - Invalid inputs
 - Boundary conditions
 - Unexpected user behaviors
+- Race condition possibilities
 
-Focus on scenarios that developers usually miss.
+Focus on scenarios that developers usually miss and that could lead to data corruption or system crashes.
 ```

@@ -2,12 +2,14 @@
 
 ## 1. UI Test Scenarios
 
-**Role:** QA Engineer
+**Role:** Senior QA Engineer
 **Objective:** Generate user-centric UI test scenarios from feature descriptions.
+**Complexity:** Intermediate
+**Target Model:** GPT-4o, Claude 3.5 Sonnet
 
 ### Prompt Template
 ```text
-Act as a QA Engineer.
+Act as a Senior QA Engineer.
 
 Given this feature description:
 {FEATURE}
@@ -18,5 +20,5 @@ Generate:
 - Cross-browser cases
 - Accessibility checks
 
-Focus on real user behavior.
+Focus on real user behavior and common friction points.
 ```

@@ -1,9 +1,11 @@
-# 🧪 API Testing Prompts
+# 🔌 API Testing Prompts
 
 ## 1. Test Case Generator
 
 **Role:** Senior QA Automation Engineer
 **Objective:** Analyze API responses and generate comprehensive test cases.
+**Complexity:** Intermediate
+**Target Model:** GPT-4o, Claude 3.5 Sonnet
 
 ### Prompt Template
 ```text
@@ -31,10 +33,12 @@ Format:
 
 ---
 
-## 2. API Validation
+## 2. API Validation Expert
 
 **Role:** API Testing Expert
 **Objective:** Validate API response structure and data integrity.
+**Complexity:** Beginner
+**Target Model:** Universal
 
 ### Prompt Template
 ```text

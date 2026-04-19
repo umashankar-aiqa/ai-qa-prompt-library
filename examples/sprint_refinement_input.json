@@ -1,0 +1,4 @@
+{
+  "user_story": "As a user, I want to be able to reset my password via email so that I can regain access to my account if I forget it.",
+  "tech_specs": "The system sends a 6-digit OTP code with a 10-minute expiry. The user has 3 attempts before the account is locked for 1 hour. Email is sent via AWS SES."
+}
