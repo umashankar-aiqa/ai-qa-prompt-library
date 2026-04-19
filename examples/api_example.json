@@ -1,0 +1,17 @@
+{
+    "status": "success",
+    "data": {
+        "user": {
+            "id": "USR-12345",
+            "name": "Jane Doe",
+            "email": "jane.doe@example.com",
+            "role": "admin",
+            "last_login": "2024-05-20T10:30:00Z",
+            "preferences": {
+                "theme": "dark",
+                "notifications": true
+            }
+        },
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
+    }
+}

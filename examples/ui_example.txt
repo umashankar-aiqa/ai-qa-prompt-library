@@ -1,0 +1,7 @@
+Feature: User Profile Dashboard
+
+Description: 
+Users should be able to view their profile details, update their avatar, and change their password. 
+The dashboard should display a summary of recent activities and a list of joined projects.
+Avatar upload supports JPG and PNG up to 2MB. 
+Password change requires the current password and a new password with at least 8 characters, one number, and one symbol.
