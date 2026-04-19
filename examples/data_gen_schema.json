@@ -1,0 +1,12 @@
+{
+    "feature": "User Profile API",
+    "fields": [
+        "first_name",
+        "last_name",
+        "email",
+        "phone_number",
+        "profile_picture_url",
+        "is_active",
+        "created_at"
+    ]
+}

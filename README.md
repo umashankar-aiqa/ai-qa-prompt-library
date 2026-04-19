@@ -1,32 +1,33 @@
 # AI QA Prompt Library 🚀
 
-This repository contains structured AI prompts designed for QA engineers to automate and enhance testing using LLMs. These prompts are role-based and designed to generate high-value, actionable testing artifacts.
+A high-impact, structured library of AI prompts and workflows designed for modern QA engineers. This repository bridges traditional quality assurance with the power of LLMs.
 
-## 🎯 Goal
-Bridge traditional QA with AI-driven testing by using structured, reusable, and context-aware prompts.
+## 🗂️ Library Structure
 
-## 📂 Repository Structure
-
-- **`prompts/`**: Core prompt library.
-  - `api_testing.md`: API test case generation and validation.
-  - `ui_testing.md`: Functional and user-centric UI scenarios.
-  - `bug_detection.md`: Root cause analysis and bug impact assessment.
-  - `edge_cases.md`: Extreme boundary conditions and system-breaking scenarios.
-  - `llm_testing.md`: Specialized prompts for testing AI/LLM applications (Hallucinations, Consistency).
-- **`examples/`**: Sample inputs to test the prompts.
-  - `api_example.json`: Sample API response.
-  - `ui_example.txt`: Sample feature description.
+- **[manual-qa/](manual-qa/)**: Core testing artifacts and strategy prompts.
+- **[automation-qa/](automation-qa/)**: Framework-specific code generation (Playwright, API).
+- **[cursor-ai/](cursor-ai/)**: Dedicated roles for IDE integration (.cursorrules).
+- **[ai-assisted-qa/](ai-assisted-qa/)**: LLM validation, hallucination checks, and data generation.
+- **[specialized-testing/](specialized-testing/)**: Security (OWASP), Performance (Load/Stress), and Mobile specifics.
+- **[workflows/](workflows/)**: Sprint planning, Daily status, and Release guides.
 
 ## 🔥 Key Features
-- **Role-Based**: Prompts act as "Senior QA Engineers" or "API Experts".
-- **Structured Output**: Clear formats for easy integration into test management tools.
-- **AI + QA Fusion**: Modern testing techniques for the AI era.
 
-## 🛠 How to Use
-1. Copy a prompt from the `prompts/` directory.
-2. Replace the placeholders (e.g., `{API_RESPONSE}`, `{FEATURE}`) with your data.
-3. Feed it to your preferred LLM (GPT-4, Claude, Gemini).
-4. Review and incorporate the generated test cases into your workflow.
+- **Standardized Format**: Every prompt includes Role, Objective, and recommended parameters.
+- **IDE Ready**: Specialized roles for Cursor AI to turn your editor into a QA expert.
+- **Modern QA Stack**: Covers Playwright, API testing, and AI hallucination detection.
+- **Workflow Oriented**: Prompts for every stage of the SDLC, from refinement to release.
+
+## 🛠 Quick Start
+
+1.  **Select a Category**: Browse the directories above for your specific needs.
+2.  **Copy a Prompt**: Choose a markdown file and copy the "Prompt Template" section.
+3.  **Inject Context**: Replace `{PLACEHOLDERS}` with your actual data (JSON, stories, etc.).
+4.  **Execute**: Run it in GPT-4, Claude 3.5, Gemini, or even locally via Cursor.
+
+## 🤝 Contributing
+
+We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for our standards and template guides.
 
 ---
-*Built for QA Engineers who want to be dangerous in AI QA.*
+*Built for the next generation of AI-Native QA Engineers.*
